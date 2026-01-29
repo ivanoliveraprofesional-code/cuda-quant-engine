@@ -1,0 +1,28 @@
+# Build Directories
+build/
+bin/
+lib/
+
+# Compiled files and objects
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.exe
+QuantEngine
+
+# IDE and Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Profiling and Logs
+*.nvvp
+*.qdrep
+reporte_*
